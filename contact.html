@@ -1,0 +1,108 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Join Free / Contact | LearnLoop (demo)</title><style>
+:root{--ink:#1d2433;--muted:#5b6475;--brand:#4f46e5;--brand2:#0ea5a4;--sun:#f59e0b;--bg:#f7f8fc;--card:#fff;--r:18px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+a{color:inherit;text-decoration:none}
+.wrap{width:92%;max-width:1100px;margin:0 auto}
+section{padding:84px 0}
+.tag{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--brand);margin-bottom:10px}
+h2{font-size:2.2rem;line-height:1.2;margin-bottom:14px}
+.lead{color:var(--muted);max-width:640px;font-size:1.05rem}
+.btn{display:inline-block;padding:13px 28px;border-radius:50px;font-weight:600;border:0;cursor:pointer;font-size:1rem;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-p{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(79,70,229,.3)}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);border-bottom:1px solid #e8eaf2}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.25rem}
+.logo i{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--brand),var(--brand2));display:grid;place-items:center;color:#fff;font-style:normal}
+nav ul{display:flex;gap:24px;list-style:none;align-items:center}
+nav a{font-weight:500;font-size:.95rem}
+nav a:hover{color:var(--brand)}
+nav .btn{padding:9px 20px;color:#fff}
+.page-hero{background:radial-gradient(circle at 85% 15%,rgba(14,165,164,.45),transparent 40%),#1e1b4b;color:#fff;padding:70px 0;text-align:center}
+.page-hero h1{font-size:2.6rem;margin-bottom:8px}.page-hero p{color:#d9dcf5;max-width:680px;margin:0 auto}
+nav a.active{color:var(--brand);font-weight:700;border-bottom:2px solid var(--brand);padding-bottom:3px}
+.joingrid{display:grid;grid-template-columns:1.35fr 1fr;gap:34px;align-items:start}
+.fcard{background:#fff;border-radius:22px;box-shadow:0 12px 34px rgba(30,27,75,.1);padding:34px}
+.fcard h2{font-size:1.7rem;margin-bottom:6px}.fcard .sub{color:var(--muted);margin-bottom:18px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fld{display:flex;flex-direction:column;gap:5px;margin-bottom:14px}
+.fld label{font-weight:600;font-size:.88rem}
+.fcard input,.fcard select,.fcard textarea{border:1.5px solid #d9dcec;background:#fbfbfe;width:100%;font:inherit;padding:12px 14px;border-radius:12px}
+.fcard input:focus,.fcard select:focus,.fcard textarea:focus{outline:0;border-color:var(--brand);box-shadow:0 0 0 3px rgba(79,70,229,.15)}
+.fcard .err{color:#dc2626;font-size:.8rem;min-height:1em}
+.fcard .bad{border-color:#ef4444}
+.radios{display:flex;gap:10px;flex-wrap:wrap}.radios label{border:1.5px solid #d9dcec;padding:9px 16px;border-radius:50px;cursor:pointer;font-weight:500}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:.88rem;margin-bottom:16px}.chk input{width:auto;margin-top:3px}
+.ibox{background:#fff;border-radius:var(--r);box-shadow:0 8px 24px rgba(30,27,75,.07);padding:22px;margin-bottom:16px;display:flex;gap:14px}
+.ibox .ii{font-size:1.6rem}.ibox b{display:block}.ibox span{color:var(--muted);font-size:.93rem}
+.next{counter-reset:n;list-style:none;padding:0}.next li{counter-increment:n;padding:8px 0 8px 40px;position:relative;color:var(--muted)}
+.next li:before{content:counter(n);position:absolute;left:0;top:7px;width:28px;height:28px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.85rem}
+footer{background:#12112e;color:#b9bcd9;padding:44px 0 22px;text-align:center;font-size:.92rem}
+footer .logo{justify-content:center;color:#fff;margin-bottom:10px}
+footer p{max-width:620px;margin:0 auto 6px}
+footer .flinks{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin:12px 0}
+footer .flinks a:hover{color:#fff}
+@media(max-width:900px){.joingrid{grid-template-columns:1fr}.frow{grid-template-columns:1fr}}
+</style></head><body><header><nav class="wrap nav"><a href="index.html" class="logo"><i>L</i>LearnLoop</a><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html" class="active">Contact</a></li><li><a href="contact.html" class="btn btn-p">Join Free</a></li></ul></nav></header>
+<section class="page-hero"><div class="wrap"><h1>Join Free</h1><p>Pick a track, tell us a little about yourself and start learning today.</p></div></section>
+<section><div class="wrap"><div class="joingrid"><div class="fcard" id="joinbox">
+<form id="f" novalidate>
+<h2>Create your free account</h2><p class="sub">It takes about a minute. All six tracks are free for students.</p>
+<div class="frow"><div class="fld"><label for="fn">Full name *</label><input id="fn" type="text" placeholder="e.g. Riya Sharma"><div class="err"></div></div>
+<div class="fld"><label for="fe">Email *</label><input id="fe" type="email" placeholder="you@example.com"><div class="err"></div></div></div>
+<div class="frow"><div class="fld"><label for="fp">Phone (optional)</label><input id="fp" type="tel" placeholder="10-digit mobile number"><div class="err"></div></div>
+<div class="fld"><label for="fc">School / College</label><input id="fc" type="text" placeholder="Your institution"></div></div>
+<div class="frow"><div class="fld"><label for="fy">Class / Year</label><select id="fy"><option>School (8-12)</option><option>College year 1</option><option>College year 2</option><option>College year 3</option><option>College year 4</option><option>Graduate</option></select></div>
+<div class="fld"><label for="ft">Track you want to start *</label><select id="ft"><option value="">Choose a track</option><option value="web">Web Basics</option><option value="data">Data Skills</option><option value="ai">AI Tools for Students</option><option value="comm">Communication</option><option value="social">Social Media for Good</option><option value="career">Career Starter</option></select><div class="err"></div></div></div>
+<div class="fld"><label>Your level</label><div class="radios"><label><input type="radio" name="lv" value="Beginner" checked> Beginner</label><label><input type="radio" name="lv" value="Some experience"> Some experience</label></div></div>
+<div class="fld"><label for="fm">What do you want to achieve? (optional)</label><textarea id="fm" rows="3" placeholder="e.g. I want to build a portfolio website"></textarea></div>
+<label class="chk"><input id="fa" type="checkbox"><span>I agree to receive course updates by email and accept the demo terms. *</span></label><div class="err" id="fae" style="margin:-10px 0 10px"></div>
+<button class="btn btn-p" type="submit" style="width:100%">Join Free &amp; Open Course</button>
+</form>
+</div>
+<div>
+<div class="ibox"><div class="ii">✉️</div><div><b>Email</b><span>hello@learnloop.example<br>We reply within 2 working days.</span></div></div>
+<div class="ibox"><div class="ii">📍</div><div><b>Address</b><span>LearnLoop Demo Campus, India<br>Online classes, no travel needed</span></div></div>
+<div class="box"><h3>What happens next</h3><ol class="next"><li>Submit the form with your selected track.</li><li>Instantly open the course page.</li><li>Do the weekly tasks and practice quizzes.</li></ol></div>
+</div></div></div></section>
+<footer><div class="wrap"><div class="logo"><i>L</i>LearnLoop</div><div class="flinks"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="faq.html">FAQ</a><a href="contact.html">Join Free</a></div>
+<p>© 2026 LearnLoop (demo). Created by Vishwajit Popat Gavali, Web Development Intern, InAmigos Foundation.</p></div></footer>
+<script>
+(function(){
+function $(s,r){return (r||document).querySelector(s)}
+function initForm(){
+ var f=document.getElementById('f');if(!f)return;
+ var t=window.__t||(new URLSearchParams(location.search)).get('track')||'';
+ if(t){document.getElementById('ft').value=t}
+}
+function setErr(el,msg){var e=el.parentNode.querySelector('.err');if(e)e.textContent=msg||'';el.classList.toggle('bad',!!msg);return !msg}
+
+document.addEventListener('submit',function(e){
+ if(e.target.id!=='f')return;
+ e.preventDefault();
+ var n=$('#fn'),m=$('#fe'),p=$('#fp'),t=$('#ft'),a=$('#fa'),ok=true;
+ ok=setErr(n,n.value.trim().length<2?'Please enter your full name':'')&&ok;
+ ok=setErr(m,/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m.value)?'':'Enter a valid email address')&&ok;
+ ok=setErr(p,p.value&&!/^[0-9+\s-]{10,14}$/.test(p.value)?'Enter a valid phone number':'')&&ok;
+ ok=setErr(t,t.value?'':'Please choose a track')&&ok;
+ $('#fae').textContent=a.checked?'':'Please accept to continue';ok=ok&&a.checked;
+ 
+ if(!ok)return;
+ 
+ // Save enrollment to localStorage
+ var user = { name: n.value.trim(), email: m.value.trim() };
+ localStorage.setItem('learnloop_user', JSON.stringify(user));
+ 
+ var enrollments = JSON.parse(localStorage.getItem('learnloop_enrollments') || '{}');
+ enrollments[t.value] = { enrolledAt: new Date().toISOString(), lastAccessed: new Date().toISOString(), completedLessons: [] };
+ localStorage.setItem('learnloop_enrollments', JSON.stringify(enrollments));
+ 
+ // Direct redirect upon pressing Join Free!
+ window.location.href = 'course-' + t.value + '.html';
+});
+
+document.addEventListener('DOMContentLoaded', initForm);
+})();
+</script></body></html>
